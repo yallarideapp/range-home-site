@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The name must match the Worker's name in the Cloudflare dashboard.
+  "name": "range-home",
+  "main": "worker/src/index.js",
+  "compatibility_date": "2026-09-30",
+  "keep_vars": true,
+  "assets": {
+    "directory": "dist-live",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Only these addresses run the Worker. Every other file is served free as a static file.
+    "run_worker_first": ["/api/*", "/content.json"]
+  },
+  "d1_databases": [
+    // Paste the id that `npx wrangler d1 create range-home` prints.
+    { "binding": "DB", "database_name": "range-home", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+  ],
+  "kv_namespaces": [
+    // Paste the id that `npx wrangler kv namespace create PHOTOS` prints.
+    { "binding": "PHOTOS", "id": "00000000000000000000000000000000" }
+  ],
+  // Clears expired sign-ins and try counts every hour.
+  "triggers": { "crons": ["17 * * * *"] },
+  // The log keeps the lines the Worker writes itself. It leaves out one line per visit, because an address can
+  // hold what the owner searched for: a customer's name or number.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
+  // Older versions of the site stay closed: each would open the same orders. Once the shop's own domain works,
+  // turn the first line to false as well, so the site has one address only (see the Cloudflare guide).
+  "workers_dev": true,
+  "preview_urls": false
+  // Secret, typed by the owner and never written here:  npx wrangler secret put SETUP_CODE
+  // Variable, once there is a domain:  SITE_URL = https://the-domain (no slash at the end)
+}

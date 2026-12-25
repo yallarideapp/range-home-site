@@ -1,0 +1,24 @@
+{
+  "name": "range-home",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs site",
+    "demo:build": "node tools/build.mjs demo",
+    "live:build": "node tools/build.mjs live",
+    "package": "node tools/package-store.mjs",
+    "test": "node tests/check.mjs",
+    "test:server": "npm run live:build && node tests/server.mjs",
+    "preview": "node tools/preview.mjs",
+    "dev": "npm run live:build && wrangler d1 migrations apply DB --local && wrangler dev",
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "wrangler": "4.176.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

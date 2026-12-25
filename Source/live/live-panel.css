@@ -1,0 +1,66 @@
+/* The sign-in card and the "Alerts & email" section. Everything here stays inside .lk, so it looks the same in
+   any panel. The panel sets the colours: --lk-main, --lk-main-ink, --lk-back and the others below. */
+.lk-body{margin:0}
+.lk{--m:var(--lk-main,#26221f);--mi:var(--lk-main-ink,#fff);--i:var(--lk-ink,#1f1d1b);--mu:var(--lk-muted,#6a645d);--l:var(--lk-line,#e2ddd6);--c:var(--lk-card,#fff);--b:var(--lk-back,#f6f3ee);--r:var(--lk-radius,14px);--s:var(--lk-round,10px);--ok:#1d7a46;--bad:#b3261e;color:var(--i);font-size:15px;line-height:1.65;text-align:start}
+.lk *{box-sizing:border-box}
+.lk [hidden]{display:none}
+.lk h1,.lk h2,.lk h3,.lk p,.lk ol,.lk ul,.lk small{margin:0;letter-spacing:normal;text-transform:none}
+.lk h1{font-size:23px;line-height:1.4;font-weight:700}
+.lk h2{font-size:18px;line-height:1.4;font-weight:700;color:var(--i)}
+.lk h3{font-size:15.5px;line-height:1.5;font-weight:700;color:var(--i)}
+.lk .lk-ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lk .muted{color:var(--mu);font-size:14px}
+.lk input[type=text],.lk input[type=password]{display:block;width:100%;min-width:0;min-height:44px;margin:0;padding:9px 12px;border:1px solid var(--l);border-radius:var(--s);background:#fff;color:#1f1d1b;font:inherit;font-size:16px;text-align:start}
+.lk input::placeholder{color:#77716a;opacity:1}
+.lk input[type=checkbox]{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--m)}
+.lk .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;min-height:44px;margin:0;padding:9px 18px;border:1px solid var(--l);border-radius:var(--s);background:var(--c);color:var(--i);font:inherit;font-size:14.5px;font-weight:600;line-height:1.4;letter-spacing:normal;text-transform:none;text-decoration:none;cursor:pointer;box-shadow:none}
+.lk .btn:hover{border-color:currentColor}
+.lk .btn[disabled]{opacity:.55;cursor:default}
+.lk .btn-main{border-color:var(--m);background:var(--m);color:var(--mi)}
+.lk .btn-danger{border-color:#e6bfbb;color:var(--bad)}
+.lk .btn-sm{min-height:40px;padding:6px 12px;font-size:13.5px}
+.lk a:focus-visible,.lk button:focus-visible,.lk input:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+
+.lk-gate{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:var(--b)}
+.lk-over{position:fixed;inset:0;z-index:9999;overflow:auto;background:#fff}
+.lk-locked{overflow:hidden}
+.lk-gate .lk-card{display:grid;gap:14px;width:100%;max-width:420px;padding:28px 24px;border:1px solid var(--l);border-radius:var(--r);background:var(--c)}
+.lk-gate img{display:block;width:64px;height:64px;border-radius:15px}
+.lk-gate .lk-name{color:var(--mu);font-weight:600}
+.lk-gate .btn-main{width:100%;min-height:48px;font-size:15.5px}
+.lk-gate .lk-lang{justify-self:center;min-height:44px;padding:6px 16px;border:0;background:none;color:var(--i);font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lk .lk-f,.lk .f{display:grid;gap:6px;min-width:0;margin:0;align-content:start}
+.lk .lk-f>span,.lk .f>span{font-size:14px;font-weight:600}
+.lk .lk-f small,.lk .f small{color:var(--mu);font-size:13px}
+.lk .lk-tick,.lk .tick{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:14.5px;font-weight:400;cursor:pointer}
+
+.lk-section,.lk-section form{display:grid;gap:16px;min-width:0}
+.lk-section .card{display:grid;gap:14px;min-width:0;margin:0;padding:20px;border:1px solid var(--l);border-radius:var(--r);background:var(--c);box-shadow:none}
+.lk .card-head{display:flex;flex-flow:row nowrap;align-items:flex-start;justify-content:space-between;gap:12px;margin:0;padding:0;border:0}
+.lk .chip{display:inline-block;flex:none;padding:2px 10px;border-radius:99px;background:var(--b);color:var(--mu);font-size:12.5px;font-style:normal;font-weight:600}
+.lk .chip.st-delivered{background:#e3f3e9;color:var(--ok)}
+.lk .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lk .btn-row{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.lk ol.how{display:grid;gap:6px;padding:0;padding-inline-start:22px;color:var(--mu);font-size:14px;list-style:decimal}
+.lk .how li{margin:0}
+.lk .big-step{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start}
+.lk .big-step .num{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--m);color:var(--mi);font-size:15px;font-weight:700}
+.lk .big-step>div{display:grid;gap:10px;justify-items:start;min-width:0;padding-block-start:4px}
+.lk .good{display:flex;gap:8px;align-items:flex-start;color:var(--ok);font-weight:600}
+.lk .good .lk-ic{margin-block-start:2px}
+.lk .devices{margin:0;padding:0;list-style:none}
+.lk .devices li{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:10px 0;border-block-start:1px solid var(--l)}
+.lk .devices b{unicode-bidi:isolate}
+.lk .devices small{display:block;color:var(--mu);font-size:12.5px}
+.lk .alert-sample{display:flex;gap:12px;align-items:center;width:100%;max-width:420px;padding:12px 14px;border:1px solid var(--l);border-radius:16px;background:var(--b)}
+.lk .alert-sample img{flex:none;width:40px;height:40px;border-radius:10px}
+.lk .alert-sample b{display:block}
+.lk .notice{margin:0;padding:10px 14px;border:1px solid var(--l);border-radius:var(--s);background:var(--b);font-size:14px}
+.lk-msg{margin:0;padding:10px 14px;border-radius:var(--s,10px);background:#e3f3e9;color:#12512f;font-size:14.5px;font-weight:600}
+.lk-msg.is-bad{background:#fbe9e7;color:#8c1d18}
+.lk-msg.is-top{position:sticky;top:calc(var(--lk-top,0px) + 8px);z-index:5;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border:1px solid currentColor}
+.lk-msg.is-top button{flex:none;width:32px;height:32px;margin:-4px 0;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:22px;line-height:1;cursor:pointer}
+.lk-msg.is-ask{position:sticky;top:calc(var(--lk-top,0px) + 8px);z-index:6;display:grid;gap:10px;border:1px solid var(--bad);background:#fff;color:#1f1d1b;font-weight:400}
+.lk-offline{text-align:center;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.lk-offline img{margin-inline:auto}
+@media(max-width:620px){.lk .two{grid-template-columns:minmax(0,1fr)}.lk-section .card{padding:16px}.lk-section form>.btn-row .btn,.lk-section .big-step .btn{flex:1 1 auto}}

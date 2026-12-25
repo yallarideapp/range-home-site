@@ -1,0 +1,80 @@
+// Shipped catalogue. Every name and price was read from a dated public post on
+// instagram.com/rangehome1 (see Documents/SOURCES.md). English names are translations.
+// Money is in fils (1 JD = 1000 fils). price null = the post showed no price.
+
+export const CATEGORIES = [
+  {"id": "cookware", "ar": "أواني الطهي", "en": "Cookware", "img": "granite-cookware-set-7"},
+  {"id": "serving", "ar": "التقديم والضيافة", "en": "Serving", "img": "oval-wooden-board-handle"},
+  {"id": "coffee", "ar": "القهوة والشاي", "en": "Coffee & tea", "img": "korkmaz-etna-coffee-pot-150ml"},
+  {"id": "kitchen", "ar": "أدوات المطبخ والتنظيم", "en": "Kitchen tools & storage", "img": "glass-jars-set-wood-base"},
+  {"id": "appliances", "ar": "الأجهزة الكهربائية", "en": "Appliances", "img": "edison-glass-electric-kettle"},
+  {"id": "decor", "ar": "الديكور والتعطير", "en": "Decor & fragrance", "img": "incense-burner-set-3"},
+  {"id": "ramadan", "ar": "زينة رمضان", "en": "Ramadan decor", "img": "qatayef-table-decor"},
+  {"id": "home", "ar": "الأثاث ومستلزمات البيت", "en": "Furniture & home", "img": "fairouz-rattan-square-table-4-chairs"},
+];
+
+export const PRODUCTS = [
+  {"id": "lina-granite-pot-20cm", "cat": "cookware", "ar": "طنجرة جرانيت Lina حجم 20 سم", "en": "Lina granite pot, 20 cm", "price": 30000, "offer": 17950, "img": "assets/products/lina-granite-pot-20cm.webp", "post": "Dgrg3-XiCjd", "date": "2026-12-07", "brand": "Lina"},
+  {"id": "granite-cookware-set-7", "cat": "cookware", "ar": "طقم طناجر 7 قطع جرانيت", "en": "Granite cookware set, 7 pieces", "price": 45000, "offer": 24950, "img": "assets/products/granite-cookware-set-7.webp", "post": "Dgx9JZPkqUp", "date": "2026-12-10"},
+  {"id": "glass-saucepan-wood-handle-1-8l", "cat": "cookware", "ar": "كسرولا بايركس حراري يد خشب 1.8 لتر", "en": "Heat-resistant glass saucepan with wooden handle, 1.8 L", "price": 7250, "offer": 3950, "img": "assets/products/glass-saucepan-wood-handle-1-8l.webp", "post": "DhFfRwhmtXK", "date": "2026-12-18"},
+  {"id": "cast-serving-pan-wood-base", "cat": "cookware", "ar": "أواني طعام سكب حراري مع قاعدة خشب", "en": "Cast-iron hot serving dish with wooden base", "price": 5950, "offer": 3950, "img": "assets/products/cast-serving-pan-wood-base.webp", "post": "DgzdtNEkkwk", "date": "2026-12-11"},
+  {"id": "oval-wooden-board-handle", "cat": "serving", "ar": "لوح خشبي بيضاوي بمقبض", "en": "Oval wooden board with handle", "price": 4950, "offer": null, "img": "assets/products/oval-wooden-board-handle.webp", "post": "DgvY3P7iDcW", "date": "2026-12-09"},
+  {"id": "serving-dishes-acrylic-lid", "cat": "serving", "ar": "جاطات تقديم مع غطاء أكريليك", "en": "Serving dishes with acrylic lid", "price": 5950, "offer": 3950, "img": "assets/products/serving-dishes-acrylic-lid.webp", "post": "DgzQAt4miv4", "date": "2026-12-11"},
+  {"id": "round-divided-serving-dish-3", "cat": "serving", "ar": "جاط تقديم دائري مقسم 3", "en": "Round 3-section serving dish", "price": 2500, "offer": 990, "img": "assets/products/round-divided-serving-dish-3.webp", "post": "Dg2ruaqiB57", "date": "2026-12-12"},
+  {"id": "crystal-glass-serving-bowl", "cat": "serving", "ar": "جاط تقديم زجاج كريستال", "en": "Crystal glass serving bowl", "price": 2850, "offer": null, "img": "assets/products/crystal-glass-serving-bowl.webp", "post": "DguowtTCNoV", "date": "2026-12-09"},
+  {"id": "coasters-set-metal-holder", "cat": "serving", "ar": "طقم كوسترات مع حمالة معدن", "en": "Coaster set with metal holder", "price": 2500, "offer": null, "img": "assets/products/coasters-set-metal-holder.webp", "post": "DhAxPaOCNN9", "date": "2026-12-16"},
+  {"id": "korkmaz-etna-coffee-pot-150ml", "cat": "coffee", "ar": "غلاية قهوة كركماز Etna 150 ml", "en": "Korkmaz Etna coffee pot, 150 ml", "price": 24000, "offer": 9600, "img": "assets/products/korkmaz-etna-coffee-pot-150ml.webp", "post": "Dg3HLTrCLow", "date": "2026-12-12", "brand": "Korkmaz"},
+  {"id": "gilded-tea-cups-saucers-6", "cat": "coffee", "ar": "طقم 6 فناجين شاي و 6 صحون مذهبين", "en": "Set of 6 gilded tea cups and 6 saucers", "price": 7500, "offer": 4950, "img": "assets/products/gilded-tea-cups-saucers-6.webp", "post": "DhFmKrwmjmP", "date": "2026-12-18"},
+  {"id": "ceramic-coffee-cups-saucers-4", "cat": "coffee", "ar": "طقم أكواب قهوة سيراميك مع صحون (4 قطع)", "en": "Ceramic coffee cups with saucers (4 pieces)", "price": 5950, "offer": null, "img": "assets/products/ceramic-coffee-cups-saucers-4.webp", "post": "DgxGKVwiJiW", "date": "2026-12-10"},
+  {"id": "teapot-warmer-stainless", "cat": "coffee", "ar": "قاعدة إبريق الشاي – ستانلس ستيل", "en": "Teapot warmer base, stainless steel", "price": 2500, "offer": null, "img": "assets/products/teapot-warmer-stainless.webp", "post": "Dgm8YgiiBch", "date": "2026-12-06"},
+  {"id": "alaseel-steel-thermos-1l", "cat": "coffee", "ar": "تيرموس ستيل الأصيل سعة 1 لتر", "en": "Al-Aseel steel thermos, 1 L", "price": 5950, "offer": null, "img": "assets/products/alaseel-steel-thermos-1l.webp", "post": "Dgxa8YbiEl_", "date": "2026-12-10", "brand": "الأصيل"},
+  {"id": "tea-glasses-set-6", "cat": "coffee", "ar": "طقم 6 استيكانات شاي", "en": "Set of 6 tea glasses (istikans)", "price": 2500, "offer": 1250, "img": "assets/products/tea-glasses-set-6.webp", "post": "Dg9jJ_qiChK", "date": "2026-12-15"},
+  {"id": "glass-mugs-set-3", "cat": "coffee", "ar": "طقم 3 مجات زجاج شفافة", "en": "Set of 3 clear glass mugs", "price": 1250, "offer": null, "img": "assets/products/glass-mugs-set-3.webp", "post": "DgnrCylCLNi", "date": "2026-12-06"},
+  {"id": "turkish-coffee-pots-gold-silver", "cat": "coffee", "ar": "ركوات قهوة تركية ذهبي وفضي بعدة أحجام", "en": "Turkish coffee pots, gold and silver, several sizes", "price": null, "offer": null, "img": "assets/products/turkish-coffee-pots-gold-silver.webp", "post": "DhBaXfxkvjz", "date": "2026-12-16"},
+  {"id": "glass-jars-set-wood-base", "cat": "kitchen", "ar": "طقم مطربانات زجاجية بقاعدة وأغطية خشبية", "en": "Glass jar set with wooden base and lids", "price": 8950, "offer": null, "img": "assets/products/glass-jars-set-wood-base.webp", "post": "DgwxYVliOHp", "date": "2026-12-10"},
+  {"id": "shishbarak-mold-metal", "cat": "kitchen", "ar": "قالب تحضير الشيشبرك المعدني", "en": "Metal shishbarak mould", "price": 2750, "offer": null, "img": "assets/products/shishbarak-mold-metal.webp", "post": "DgpMxKsCKb0", "date": "2026-12-07"},
+  {"id": "pyramid-grater-stainless", "cat": "kitchen", "ar": "مبشرة هرمية ستانلس ستيل", "en": "Stainless steel pyramid grater", "price": 2500, "offer": null, "img": "assets/products/pyramid-grater-stainless.webp", "post": "DhA-787CBtx", "date": "2026-12-16"},
+  {"id": "bamboo-multi-use-set-5", "cat": "kitchen", "ar": "طقم متعدد الاستخدامات من خشب البامبو – 5 قطع", "en": "Bamboo multi-purpose set, 5 pieces", "price": 1990, "offer": null, "img": "assets/products/bamboo-multi-use-set-5.webp", "post": "DgfFGOVCOMk", "date": "2026-12-03"},
+  {"id": "ice-cream-salt-shaker-set", "cat": "kitchen", "ar": "طقم مملحة شكل آيس كريم", "en": "Ice-cream-shaped salt shaker set", "price": 1500, "offer": null, "img": "assets/products/ice-cream-salt-shaker-set.webp", "post": "Dg4752TiKSR", "date": "2026-12-13"},
+  {"id": "alaseel-steel-chopping-board", "cat": "kitchen", "ar": "لوح فرم ستانلس ستيل الأصيل (5 أحجام)", "en": "Al-Aseel stainless steel chopping board (5 sizes)", "price": null, "offer": null, "img": "assets/products/alaseel-steel-chopping-board.webp", "post": "DhDjwWQiDQI", "date": "2026-12-17", "brand": "الأصيل"},
+  {"id": "korkmaz-aqua-turkish-coffee-machine", "cat": "appliances", "ar": "ماكينة قهوة تركية Korkmaz Aqua", "en": "Korkmaz Aqua Turkish coffee machine", "price": 120000, "offer": 47950, "img": "assets/products/korkmaz-aqua-turkish-coffee-machine.webp", "post": "Dg2eD8fCDQG", "date": "2026-12-12", "brand": "Korkmaz"},
+  {"id": "alaseel-vertical-garment-steamer", "cat": "appliances", "ar": "مكواة بخار عمودية للملابس من الأصيل", "en": "Al-Aseel vertical garment steamer", "price": 45000, "offer": null, "img": "assets/products/alaseel-vertical-garment-steamer.webp", "post": "DgkwtPuCLW6", "date": "2026-12-05", "brand": "الأصيل"},
+  {"id": "edison-glass-electric-kettle", "cat": "appliances", "ar": "إبريق غلي كهربائي زجاجي – إديسون", "en": "Edison glass electric kettle", "price": 12000, "offer": null, "img": "assets/products/edison-glass-electric-kettle.webp", "post": "DgkojCZEgyN", "date": "2026-12-05", "brand": "Edison"},
+  {"id": "gold-decor-piece", "cat": "decor", "ar": "قطعة ديكور ذهبية", "en": "Gold decor piece", "price": 19990, "offer": null, "img": "assets/products/gold-decor-piece.webp", "post": "DgesKHRiLdQ", "date": "2026-12-03"},
+  {"id": "incense-burner-set-3", "cat": "decor", "ar": "طقم مبخرة 3 قطع", "en": "Incense burner set, 3 pieces", "price": 10000, "offer": 4950, "img": "assets/products/incense-burner-set-3.webp", "post": "DhAVv61CFyS", "date": "2026-12-16"},
+  {"id": "home-fragrance-set", "cat": "decor", "ar": "طقم تعطير المنزل", "en": "Home fragrance set", "price": 8950, "offer": 6950, "img": "assets/products/home-fragrance-set.webp", "post": "Dgfgm_JCBad", "date": "2026-12-03"},
+  {"id": "home-fragrance-candle-diffuser-set", "cat": "decor", "ar": "طقم تعطير المنزل – شمعة وفواحة عطرية", "en": "Home fragrance set: candle and diffuser", "price": 6950, "offer": 3950, "img": "assets/products/home-fragrance-candle-diffuser-set.webp", "post": "DgdQYLwiJTR", "date": "2026-12-02"},
+  {"id": "flower-vases-colours", "cat": "decor", "ar": "فازات ورد بعدة ألوان", "en": "Flower vases in several colours", "price": 1500, "offer": 750, "img": "assets/products/flower-vases-colours.webp", "post": "DgfTaIZiHrN", "date": "2026-12-03"},
+  {"id": "led-flame-candle-11cm", "cat": "decor", "ar": "شمعة مضيئة بالبطارية بشعلة LED متحركة (11 سم)", "en": "Battery LED candle with moving flame (11 cm)", "price": 750, "offer": null, "img": "assets/products/led-flame-candle-11cm.webp", "post": "DhBMS8JEml8", "date": "2026-12-16"},
+  {"id": "qatayef-table-decor", "cat": "ramadan", "ar": "قطعة ديكور طاولة قطايف", "en": "Qatayef table decor piece", "price": 3990, "offer": null, "img": "assets/products/qatayef-table-decor.webp", "post": "DhAjdZmEu_V", "date": "2026-12-16"},
+  {"id": "ramadan-jug", "cat": "ramadan", "ar": "شاف رمضان", "en": "Ramadan jug", "price": 3500, "offer": null, "img": "assets/products/ramadan-jug.webp", "post": "Dg602vOiI6H", "date": "2026-12-13"},
+  {"id": "dallah-juice-jug", "cat": "ramadan", "ar": "شاف للعصائر على شكل دلة", "en": "Dallah-shaped juice jug", "price": 1950, "offer": null, "img": "assets/products/dallah-juice-jug.webp", "post": "Dg5lID3krFj", "date": "2026-12-13"},
+  {"id": "ramadan-light-string", "cat": "ramadan", "ar": "حبل زينة رمضان مضيئة", "en": "Ramadan light string", "price": 1950, "offer": null, "img": "assets/products/ramadan-light-string.webp", "post": "DhGPY47kswz", "date": "2026-12-18"},
+  {"id": "ramadan-wooden-stand", "cat": "ramadan", "ar": "ستاند زينة رمضانية خشبي عدد 1", "en": "Wooden Ramadan decoration stand (1 piece)", "price": 990, "offer": null, "img": "assets/products/ramadan-wooden-stand.webp", "post": "DhDIQC0iJA2", "date": "2026-12-17"},
+  {"id": "ramadan-wall-hanging", "cat": "ramadan", "ar": "تعليقة رمضانية", "en": "Ramadan wall hanging", "price": 990, "offer": null, "img": "assets/products/ramadan-wall-hanging.webp", "post": "Dg7FO8niKxK", "date": "2026-12-14"},
+  {"id": "ramadan-kids-night-light", "cat": "ramadan", "ar": "ضوء ليلي رمضاني صغير للأطفال عدد 1", "en": "Small Ramadan night light for kids (1 piece)", "price": 990, "offer": null, "img": "assets/products/ramadan-kids-night-light.webp", "post": "DhDc0r5iP7z", "date": "2026-12-17"},
+  {"id": "fairouz-rattan-square-table-4-chairs", "cat": "home", "ar": "طقم طاولة راتان مربعة + 4 كراسي فيروز", "en": "Fairouz square rattan table set + 4 chairs", "price": 54000, "offer": 45000, "img": "assets/products/fairouz-rattan-square-table-4-chairs.webp", "post": "Dg9xc3Fkl3X", "date": "2026-12-15"},
+  {"id": "saraya-round-table-4-chairs", "cat": "home", "ar": "طقم طاولة مدور + أربع كراسي سرايا", "en": "Saraya round table set + 4 chairs", "price": 25500, "offer": 19950, "img": "assets/products/saraya-round-table-4-chairs.webp", "post": "DhFz59mGvbo", "date": "2026-12-18"},
+  {"id": "service-table-metal-wood", "cat": "home", "ar": "طاولة سيرفس معدن وخشب", "en": "Side service table, metal and wood", "price": 7950, "offer": 3950, "img": "assets/products/service-table-metal-wood.webp", "post": "DhEFCeDGiop", "date": "2026-12-17"},
+  {"id": "door-mat-40x60", "cat": "home", "ar": "دعاسة مدخل 40×60", "en": "Door mat, 40×60", "price": 2950, "offer": 1475, "img": "assets/products/door-mat-40x60.webp", "post": "DgqORXECPI2", "date": "2026-12-07"},
+  {"id": "small-straw-basket", "cat": "home", "ar": "سلة قش صغيرة", "en": "Small straw basket", "price": 990, "offer": null, "img": "assets/products/small-straw-basket.webp", "post": "Dge3ZZdCAUz", "date": "2026-12-03"},
+  {"id": "straw-baskets-lace-3-sizes", "cat": "home", "ar": "سلال قش ببطانة قماش وتفاصيل دانتيل – 3 أحجام", "en": "Fabric-lined straw baskets with lace details (3 sizes)", "price": null, "offer": null, "img": "assets/products/straw-baskets-lace-3-sizes.webp", "post": "DgclNaZiMgA", "date": "2026-12-02"},
+];
+
+// Photos from the store's own "new arrivals" posts: shown as links to the post, with no name or price.
+export const ARRIVALS = [
+  {"img": "assets/arrivals/DgkHfW0CMjO.webp", "post": "DgkHfW0CMjO", "date": "2026-12-05"},
+  {"img": "assets/arrivals/Dg7Xg0LiOxp.webp", "post": "Dg7Xg0LiOxp", "date": "2026-12-14"},
+  {"img": "assets/arrivals/Dg7m1ShCP2q.webp", "post": "Dg7m1ShCP2q", "date": "2026-12-14"},
+  {"img": "assets/arrivals/DgnVzyGiMkq.webp", "post": "DgnVzyGiMkq", "date": "2026-12-06"},
+  {"img": "assets/arrivals/DhCsuuIiL4Z.webp", "post": "DhCsuuIiL4Z", "date": "2026-12-17"},
+  {"img": "assets/arrivals/Dg77z49iEcM.webp", "post": "Dg77z49iEcM", "date": "2026-12-14"},
+  {"img": "assets/arrivals/DhC6eNSiI1M.webp", "post": "DhC6eNSiI1M", "date": "2026-12-17"},
+  {"img": "assets/arrivals/Dgpzv3BCAK-.webp", "post": "Dgpzv3BCAK-", "date": "2026-12-07"},
+  {"img": "assets/arrivals/Dg74n5lCJuU.webp", "post": "Dg74n5lCJuU", "date": "2026-12-14"},
+  {"img": "assets/arrivals/Dg-hC2_CM9a.webp", "post": "Dg-hC2_CM9a", "date": "2026-12-15"},
+  {"img": "assets/arrivals/Dg5XcGWiIgx.webp", "post": "Dg5XcGWiIgx", "date": "2026-12-13"},
+  {"img": "assets/arrivals/Dgps4b9CNad.webp", "post": "Dgps4b9CNad", "date": "2026-12-07"},
+];
+
+export const HERO = ["oval-wooden-board-handle", "flower-vases-colours", "teapot-warmer-stainless", "home-fragrance-candle-diffuser-set", "ceramic-coffee-cups-saucers-4", "glass-mugs-set-3"];
