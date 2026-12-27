@@ -886,9 +886,14 @@ h1:focus-visible{outline:none}
 
 /* ---------- photos are shown whole ----------
    A product's photo is the picture the shop posted, uncut: in the lists, on its own page and in the bag (Jafar, 27 Dec 2026).
-   --pic is the shape of its place in the lists: the shape most of this shop's photos have. The home page keeps its own shapes. */
+   --pic is the shape of its place in the lists: the shape most of this shop's photos have. The home page follows the same rule: its shapes hold the whole photo. */
 :root{--pic:4/5}
-html:not([data-at=home]) .card-media{aspect-ratio:var(--pic)}
-html:not([data-at=home]) .card-media img,.pl-pic img,.big-pic img,.line-img img{object-fit:contain}
+.card-media{aspect-ratio:var(--pic)}
+.card-media img,.pl-pic img,.big-pic img,.line-img img{object-fit:contain}
 .pd-media{aspect-ratio:auto}
 .pd-media img{display:block;height:auto;object-fit:contain}
+/* -- the home page: its shapes hold the whole photo -- */
+.arch img,.slide[data-pos="0"] .arch img{object-fit:contain;padding:30% 7% 16%;transform:none}
+.cat-img{border-radius:18px;aspect-ratio:var(--pic)}
+.cat-img img,.cat-img .noimg{object-fit:contain;padding:5px}
+.pl-pic img{object-fit:contain}
