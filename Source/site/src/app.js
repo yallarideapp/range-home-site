@@ -15,6 +15,7 @@ import { createMeasurement } from './measurement.js';
 import { mine, STATUS_WORDS } from '../../shared/history.js';
 import './shopper/shopper-rules.js';
 import './shopper/shopper.js';
+import { WHOLE } from '../../shared/whole.js';
 
 // Accounts: on the live site they are the server's, in the other copies they stay in this browser.
 if (__MODE__ === 'live') require('./shopper/shopper-live.js'); else require('./shopper/shopper-demo.js');
@@ -108,7 +109,8 @@ const ext = 'target="_blank" rel="noopener"';
 const dateText = (iso) => { try { return new Intl.DateTimeFormat(lang === 'ar' ? 'ar-JO-u-nu-latn' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`)); } catch { return iso; } };
 const product = (id) => content.products.find((p) => p.id === id && !p.hidden);
 const category = (id) => content.categories.find((c) => c.id === id);
-const img = (src, alt, cls = '') => (src ? `<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}" width="600" height="600" loading="lazy" decoding="async">` : `<span class="noimg ${cls}">${mark(56)}</span>`);
+const whole = (s) => (typeof s === 'string' && s.startsWith('assets/products/') && route?.name !== 'home' && WHOLE.has(s.slice(16)) ? `assets/whole/${s.slice(16)}` : s); // the photo as the shop posted it, on every page but the home page
+const img = (src, alt, cls = '') => (src ? `<img class="${cls}" src="${esc(whole(src))}" alt="${esc(alt)}" width="600" height="600" loading="lazy" decoding="async">` : `<span class="noimg ${cls}">${mark(56)}</span>`);
 // The store's mark: its own logo as drawn in icons.js, or the picture uploaded in the admin.
 const mark = (size) => (S().theme.logo ? `<img class="logo-mark" src="${esc(S().theme.logo)}" alt="" width="${size}" height="${size}">` : logoMark(size));
 const bagCount = () => bag.reduce((n, l) => n + l.qty, 0);
@@ -676,6 +678,7 @@ const measure = createMeasurement({ enabled: MODE !== 'demo' && /^https?:$/.test
 
 // ---------- drawing ----------
 function render(focusHeading = false) {
+  document.documentElement.dataset.at = route.name; // the style sheet shows photos whole on every page but the home page
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   const page = PAGES[route.name] || PAGES.home;

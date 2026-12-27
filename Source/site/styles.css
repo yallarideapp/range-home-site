@@ -883,3 +883,12 @@ h1:focus-visible{outline:none}
 @media (max-width:860px){.sa-people li{grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:14px 0}.sa-people li>*{grid-column:1/-1;justify-self:start}.sa-people li>b{grid-column:1}.sa-people li>.sa-link{grid-row:1;grid-column:2;padding:0}}
 /* accounts: this site's colours */
 .sa,.sa-line{--sa-main:var(--brand);--sa-main-ink:#fff;--sa-line:var(--sand-2);--sa-soft:var(--brand-tint);--sa-muted:var(--muted);--sa-field:#fff;--sa-field-ink:var(--ink);--sa-round:12px}
+
+/* ---------- photos are shown whole ----------
+   A product's photo is the picture the shop posted, uncut: in the lists, on its own page and in the bag (Jafar, 27 Dec 2026).
+   --pic is the shape of its place in the lists: the shape most of this shop's photos have. The home page keeps its own shapes. */
+:root{--pic:4/5}
+html:not([data-at=home]) .card-media{aspect-ratio:var(--pic)}
+html:not([data-at=home]) .card-media img,.pl-pic img,.big-pic img,.line-img img{object-fit:contain}
+.pd-media{aspect-ratio:auto}
+.pd-media img{display:block;height:auto;object-fit:contain}
